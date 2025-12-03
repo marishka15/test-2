@@ -11,7 +11,7 @@ export function createGrid(container, size) {
     const cell = document.createElement("div");
     cell.className = "cell";
     cell.dataset.index = String(i);
-    container.appendChild(cell);
+    container.append(cell);
   }
 }
 
@@ -30,7 +30,7 @@ export function pickRandomCellIndexExcept(total, exceptIndex) {
 function placeCharacterIntoCell(cell, img) {
   // не используем removeChild; просто appendChild к новой ячейке
   // appendChild переместит узел из старого родителя в новый автоматически
-  cell.appendChild(img);
+  cell.append(img);
 }
 
 export function initGame() {
